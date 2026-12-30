@@ -1,7 +1,7 @@
 --!strict
 --[[ 
-	AlertSystem.luau
-	Authors: @david.ltc;  / Big Pickle@opencode
+	AlertSystem.luau | ModuleScript
+	Authors: @david.ltc / Big Pickle@opencode
 	Date: 12.30.2026 --yo its my bday today
 
  Ported and generalized from the leaked place's top-of-screen alert system:
